@@ -1,0 +1,24 @@
+{
+  "name": "practice-redgreenrefactor-lyndsey-casey-navya",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lyndseydj1808/practice-redGreenRefactor-Lyndsey-Casey-Navya.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Lyndseydj1808/practice-redGreenRefactor-Lyndsey-Casey-Navya/issues"
+  },
+  "homepage": "https://github.com/Lyndseydj1808/practice-redGreenRefactor-Lyndsey-Casey-Navya#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
